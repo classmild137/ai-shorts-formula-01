@@ -5,7 +5,7 @@
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 import { join } from "node:path";
 
-const FORMULA = `0-2s: alarm 06:00, balance moved. My AI farmed while I slept — win or rug? Captions word-by-word, bold white, $ yellow, bottom. 3-10: 02:00/3:30/5:00; 11-20 re-hook: failure; 21-28: balance now; 29-30: 'tomorrow: did it sell?' loops back. CapCut+ElevenLabs 9:16. Same locks daily`;
+const FORMULA = `0-2s: alarm 06:00, balance moved. My AI farmed while I slept—win/rug? Word-by-word captions, bold white, $/nums yellow=money, bottom. 3-10: 02:00/3:30/5:00; 11-20 re-hook: rug; 21-28: balance now; 29-30: 'tomorrow: did it sell?' loops. CapCut+ElevenLabs 9:16. Same locks daily`;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
